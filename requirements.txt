@@ -1,0 +1,16 @@
+pandas
+numpy
+requests
+beautifulsoup4
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+joblib
+sqlalchemy
+sentence-transformers
+chromadb
+langgraph
+fastapi
+uvicorn
+pydanticGet-Content requirements.txt
