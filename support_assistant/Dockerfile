@@ -1,0 +1,20 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY . /app
+
+RUN python -m pip install --upgrade pip setuptools wheel
+
+RUN pip install --no-cache-dir \
+    fastapi \
+    uvicorn \
+    pydantic \
+    chromadb \
+    sentence-transformers \
+    langgraph \
+    langchain-core
+
+EXPOSE 8000
+
+CMD ["uvicorn", "support_assistant.main:app", "--host", "0.0.0.0", "--port", "8000"]
